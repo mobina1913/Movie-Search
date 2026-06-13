@@ -1,0 +1,35 @@
+The Shawshank Redemption,Drama,USA,1994,9.3,Two imprisoned men bond over years and find hope
+The Godfather,Crime,USA,1972,9.2,The aging patriarch transfers control of his empire to his son
+The Dark Knight,Action,USA,2008,9.0,Batman faces the Joker in Gotham city
+Pulp Fiction,Crime,USA,1994,8.9,Stories of crime interwoven in Los Angeles
+Forrest Gump,Drama,USA,1994,8.8,A simple man experiences historical events
+Fight Club,Drama,USA,1999,8.8,An underground fight club changes a man's life
+The Lord of the Rings,Action,USA,2001,8.8,A hobbit begins a journey to destroy a ring
+The Godfather Part II,Crime,USA,1974,9.0,The early life of Vito Corleone
+The Good the Bad and the Ugly,Action,USA,1966,8.8,Three men search for buried gold
+Se7en,Crime,USA,1995,8.6,Two detectives hunt a serial killer
+Parasite,Drama,South Korea,2019,8.6,A poor family infiltrates a rich household
+Spirited Away,Animation,Japan,2001,8.6,A girl enters a mysterious spirit world
+Your Name,Animation,Japan,2016,8.4,Two teenagers share a strange connection
+Oldboy,Crime,South Korea,2003,8.4,A man seeks revenge after years of imprisonment
+Amelie,Comedy,France,2001,8.3,A shy waitress decides to change lives
+The Intouchables,Comedy,France,2011,8.5,A friendship between a rich man and his caretaker
+A Separation,Drama,Iran,2011,8.3,A couple faces conflict and legal issues
+Children of Heaven,Drama,Iran,1997,8.2,A brother and sister share one pair of shoes
+The Salesman,Drama,Iran,2016,7.8,A couple deals with a shocking incident
+About Elly,Drama,Iran,2009,8.0,A group trip turns into a mystery
+Train to Busan,Horror,South Korea,2016,7.6,A zombie outbreak on a train
+The Host,Horror,South Korea,2006,7.1,A monster appears from a river
+Ringu,Horror,Japan,1998,7.2,A cursed videotape causes death
+Howl's Moving Castle,Animation,Japan,2004,8.2,A girl is cursed and meets a wizard
+The Lion King,Animation,USA,1994,8.5,A lion cub learns about responsibility
+Toy Story,Animation,USA,1995,8.3,Toys come to life when humans are away
+Titanic,Romance,USA,1997,7.9,A love story on the Titanic ship
+La La Land,Romance,USA,2016,8.0,A musician and actress fall in love
+The Notebook,Romance,USA,2004,7.8,A romantic story across years
+Her,Romance,USA,2013,8.0,A man falls in love with an AI system
+Inception,Sci-Fi,USA,2010,8.8,A group infiltrates dreams
+Interstellar,Sci-Fi,USA,2014,8.6,A journey through space to save humanity
+The Matrix,Sci-Fi,USA,1999,8.7,A man discovers reality is a simulation
+The Wandering Earth,Sci-Fi,China,2019,7.1,Humanity tries to move Earth to a new star
+Battle of Memories,Sci-Fi,China,2017,7.0,A man tries to reconstruct memories
